@@ -722,16 +722,6 @@ misid-plots-fake_mu-run2ang: $(BINPATH)/MisIDPlots
 	@mkdir -p $(OUT_DIR)
 	$< -o $(OUT_DIR) -c $(YML_FILE_RUN2ANG) --fake_mu --run2ang 2>&1 | tee $(OUT_DIR)/stdout.log
 
-pidcalib-plots: $(BINPATH)/MakePIDCalibPlots
-	$(eval OUT_DIR := $(GENPATH)/rdx-$(TIME_STAMP)-pidcalib-plots)
-	@mkdir -p $(OUT_DIR)
-	$< -o $(OUT_DIR) -c $(YML_FILE) 2>&1 | tee $(OUT_DIR)/stdout.log
-
-pidcalib-plots-run2ang: $(BINPATH)/MakePIDCalibPlots
-	$(eval OUT_DIR := $(GENPATH)/rdx-$(TIME_STAMP)-pidcalib-plots-run2ang)
-	@mkdir -p $(OUT_DIR)
-	$< -o $(OUT_DIR) -c $(YML_FILE_RUN2ANG) --run2ang 2>&1 | tee $(OUT_DIR)/stdout.log
-
 ########
 # Test #
 ########

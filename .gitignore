@@ -1,6 +1,7 @@
 .virtualenv
 .lvimrc
 .matplotlib
+.direnv
 bin
 gen
 .vscode-cpptools

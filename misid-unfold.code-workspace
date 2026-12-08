@@ -35,7 +35,7 @@
             // They are currently hardcoded and since some appear multiple times in the
             // store (such as boost-1.75.0-dev), I'm not sure which one is the correct
             // (they look equivalent, but they have different hashes so there is some difference).
-            "/nix/store/dlwb9al8d40rllzbhfbzj28jips65lr6-root-6.32.16/include/*",
+            "/nix/store/vz8kqa858zs01r3784z6ql18pg1gpbnp-root-6.32.24/include/**",
             "/nix/store/p43w4kclrk5hx3jpwzz9ax7b5v5ln14c-roounfold-2.1/include/",
             "/nix/store/3zvgb0wgvbjal65sb4mz50r0dzsgsdn4-libyaml-cpp-0.6.3/include/",
             "/nix/store/8cibp0m4s32xzh9ybk2lcr0hkzanaryw-boost-1.75.0/include",
